@@ -1,0 +1,6 @@
+{
+  "name": "Apna Mart",
+  "description": "Apna Mart is a premium, offline-first grocery delivery application featuring an interactive store experience, rider order management, a comprehensive admin dashboard, and a smart AI shopping assistant powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
